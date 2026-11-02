@@ -22,6 +22,7 @@ To develop and share open-source tools, platforms, and ideas that help reimagine
 | **Plantis Utilis** | Platform for local food, guerrilla gardens, vending nodes | In development |
 | **Moduverum** | Modular design, reusable packaging, sustainable infrastructure - geoengineering solutions | Conceptual design ready |
 | **Amphitrite** | Deep-ocean current acceleration via energy input valves | R&D prototyping |
+| **Boreas** | Atmospheric dynamics and targeted perturbation research  | Early research concept |
 | **Agora** | Civic identity, reputation-based voting & public service billing | System architecture defined |
 | **Endless Life / Athéné Core** | Ethical AI persona extension, grief & memory support | Alpha stage |
 | **Pulsar Vault** | Long-term knowledge archive for civilizational continuity | Archiving model in progress |
@@ -43,10 +44,9 @@ From now on, I am working in public. You're welcome to:
 
 ## Contact & Links
 
--  Learn more about Terraphoria on [Patreon](https://patreon.com/TerraphoriaProject)  
 -  Website coming soon --- www.terraphoria-consulting.com  
 -  Follow my updates on [LinkedIn](https://www.linkedin.com/in/gábor-zoltán-nagy-3064aa367)  
--  Reach out: terraphoria@europe.com
+-  Reach out: gabornagy@terraphoria-consulting.com
 
 ---
 
